@@ -1,0 +1,3 @@
+automation/briefing-mail/.env
+*.env
+.env
